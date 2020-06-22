@@ -1,3 +1,4 @@
-Welcome to my wiki!
+Welcome to my wiki! This will probably contain a variety of unrelated topics.
 
-[VACC Documentation](VACC_Documentation)
+
+[HPC Documentation](HPC Documentation)
