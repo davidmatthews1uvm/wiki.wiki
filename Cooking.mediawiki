@@ -17,3 +17,7 @@ This is a work in progress. I am slowly digitizing and adding recipes I like. In
 
 == Desserts ==
 * [[Pies]]
+
+
+== Misc ==
+* [[Apple Sauce]]
