@@ -17,6 +17,7 @@ This is a work in progress. I am slowly digitizing and adding recipes I like. In
 
 == Desserts ==
 * [[Pies]]
+* [[Chocolate Chip Cookies]]
 
 
 == Misc ==
@@ -25,4 +26,5 @@ This is a work in progress. I am slowly digitizing and adding recipes I like. In
 == Scratchpad ==
 Place to store some to-make links, thoughts about recipes I have made, etc.
 Will likely not be regularly updated.
+
 [[Cooking Scratchpad]]
