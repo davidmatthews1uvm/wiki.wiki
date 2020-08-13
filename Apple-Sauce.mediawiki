@@ -1,0 +1,44 @@
+== Introduction ==
+This recipe was developed during fall of 2017 based off of many recipes from online
+
+== Time == 
+=== Total Time ===
+1 hour-ish
+
+=== Time Breakdown === 
+{| class="wikitable"
+|-
+! Time (hours) !! Stage
+|-
+| .2 || Prep
+|-
+| 0.8 || Cooking
+|}
+
+== Ingredients ==
+{| class="wikitable"
+|-
+! Ingredient !! Amount
+|-
+| Apples (and pears optionally) || as many as you want
+|-
+| Spices, e.g.:
+* Pumpkin Pie Spice
+* Ginger
+* Cinnamon
+* Nutmeg
+* Allspice (optional)
+* etc.
+|| To taste
+|-
+| Maple Syrup / sugar / etc. || a little
+|-
+| Water || a little
+|}
+
+== Directions == 
+* Peel and chop all apples / other fruit.
+* Add all ingredients to a pod. Put cover on, cook over medium heat.
+* Stir occasionally, mushing apples as necessary.
+* Remove from heat, let sit.
+* Refrigerate.
