@@ -21,3 +21,8 @@ This is a work in progress. I am slowly digitizing and adding recipes I like. In
 
 == Misc ==
 * [[Apple Sauce]]
+
+== Scratchpad ==
+Place to store some to-make links, thoughts about recipes I have made, etc.
+Will likely not be regularly updated.
+[[Cooking Scratchpad]]
