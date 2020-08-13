@@ -10,10 +10,10 @@ This is a work in progress. I am slowly digitizing and adding recipes I like. In
 == Dinner ==
 * [[Paneer Tikka Masala]]
 
-
 == Breakfast ==
 * [[Lemon Poppy Seed Scones]]
 * [[Orange Cranberry Scones]]
+* [[Granola]]
 
 == Desserts ==
 * [[Pies]]
