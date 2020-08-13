@@ -1,1 +1,1 @@
-Cut and cook 1-2 cups of cubed paneer. Mix into [Chicken Tikka Masala](https://www.bonappetit.com/recipe/chicken-tikka-masala) recipe and omit the chicken.
+Cut and cook 1-2 cups of cubed paneer. Mix into Bon Appetit's [Chicken Tikka Masala recipe](https://www.bonappetit.com/recipe/chicken-tikka-masala) and omit the chicken.
