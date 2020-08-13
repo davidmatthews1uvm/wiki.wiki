@@ -1,0 +1,49 @@
+
+== Time == 
+=== Total Time ===
+1 hour
+
+=== Time Breakdown === 
+{| class="wikitable"
+|-
+! Time (hours) !! Stage
+|-
+| .1 || Prep
+|-
+| 0.75 || Cooking
+|}
+
+== Ingredients ==
+=== Filling ===
+{| class="wikitable"
+|-
+! Ingredient !! Amount
+|-
+| Spices, e.g.:
+* Cinnamon (1 tbsp)
+* Nutmeg (1 tsp)
+* Allspice (optional)
+* etc.
+|| To taste
+|}
+
+=== Crust ===
+{| class="wikitable"
+|-
+! Ingredient !! Amount
+|-
+| Egg || 1
+|-
+| White Sugar || 0.5-0.75 Cups
+|-
+| All-Purpose Flour || 1 Cup
+|-
+| Melted Butter  || 6 Table Spoons
+|}
+
+
+== Directions == 
+* Pre Heat oven to 350F.
+* Fill a 10-inch glass pie plate with apples. Sprinkle apples with cinnamon and sugar.
+* Beat egg; add sugar, flour and butter. Mix well to form a paste. Spread over apples.
+* Bake for about 45 mins until the top is hard and golden brown.
