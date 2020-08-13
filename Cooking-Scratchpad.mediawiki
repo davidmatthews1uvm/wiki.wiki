@@ -4,5 +4,5 @@
 
 
 == Recipes to maybe test ==
-* [https://cooking.nytimes.com/recipes/1020550-vegetable-pajeon-korean-scallion-pancakes-with-vegetables Vegetable Pajeon Korean Scallion Pancakes]
-* [https://cookieandkate.com/best-ratatouille-recipe/ Ratatouille] 
+* [https://cooking.nytimes.com/recipes/1020550-vegetable-pajeon-korean-scallion-pancakes-with-vegetables Vegetable Pajeon Korean Scallion Pancakes] (NYTimes Cooking)
+* [https://cookieandkate.com/best-ratatouille-recipe/ Ratatouille](Cookie and kate)
