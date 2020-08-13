@@ -1,3 +1,7 @@
+= Intro =
+
+This is a work in progress. I am slowly digitizing and adding recipes I like. Initial import was from my old media wiki site.
+
 == Bread ==
 * [[White Bread]]
 * [[Challah]]
