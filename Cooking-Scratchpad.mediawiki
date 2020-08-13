@@ -1,3 +1,7 @@
 == Recipes to test ==
 * [https://www.yummly.com/recipe/Mushroom-Paella-2646548 Mushroom Paella]
 * [https://cookieandkate.com/thai-red-curry-recipe/#tasty-recipes-23970 Thai Red Curry] (made once in NL)
+
+
+== Recipes to maybe test ==
+* [https://cooking.nytimes.com/recipes/1020550-vegetable-pajeon-korean-scallion-pancakes-with-vegetables] 
