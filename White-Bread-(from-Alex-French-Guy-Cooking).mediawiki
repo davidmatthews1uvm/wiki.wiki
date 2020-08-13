@@ -1,0 +1,56 @@
+== Introduction ==
+This recipe is from Alex the French Guy Cooking's youtube channel. The video is, [https://youtu.be/1r6jV-MaQuc here.]
+
+== Time == 
+=== Total Time ===
+3-4.5 Hours
+
+=== Time Breakdown === 
+{| class="wikitable"
+|-
+! Time (hours) !! Stage
+|-
+| .33 || Initial mix + knead
+|-
+| 1-2 || First Proof
+|-
+| 0.1 || Second knead
+|-
+| 0.5-1 || Second proof
+|-
+| 1 || In oven.
+|}
+
+== Ingredients ==
+{| class="wikitable"
+|-
+! Ingredient !! Amount
+|-
+| Bread flour || 1 kg
+|-
+| Fresh yeast or dry active yeast || 40 g fresh or 15 g dry
+|-
+| De-chlorinated Water || 600 g
+|-
+| Salt || 18 g
+|}
+
+== Directions == 
+* Mix the water and yeast in a bowl.
+* In the bowl of a mixer, drop 18 grams of salt, then add a kilo of bread flour and start to mix slowly. 
+* Add the water and yeast to the bowl of the mixer.
+* As soon as everything is properly incorporated, set the speed to minimum and knead the dough for 10 minutes
+* First proofing: Place the dough in an airtight container and let it proof in a warm and dark place for 1-2 hours.
+* Then, press down the dough and shape as seen in this [https://youtu.be/1r6jV-MaQuc video.]
+**time = 2:33
+** Fold it on itself a few times. From the outside towards the center.
+** Turn upside down and turn into a ball keeping the knot on the bottom.
+* Second proofing: Place the dough on parchment paper, in an airtight container and let rise for 0.5-1 hours.
+** While this is happening, preheat the oven to 250˚C.
+** If possible, use a dutch oven. If you are using one, add let it preheat in the oven.
+* Gently transfer the dough ball to the dutch oven / other container and slit the top in a few places.
+* Let the bread bake at 250˚C for 30 minutes and then lower the heat to 230˚C for another 30 minutes.
+** Note: You need steam to generate a good crust. If unable to use a dutch oven, try to add steam either by putting a tray of water below the bread, by covering the bread, or something else.
+** Leave the steam in throughout the whole baking process.
+* Let the bread cool on a cooling rack.
+* Enjoy.
