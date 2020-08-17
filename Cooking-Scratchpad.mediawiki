@@ -1,5 +1,4 @@
 == Recipes to test ==
-* [https://www.yummly.com/recipe/Mushroom-Paella-2646548 Mushroom Paella] (Yummly)
 * [https://cookieandkate.com/thai-red-curry-recipe/#tasty-recipes-23970 Thai Red Curry] (Cookie and Kate; made once in NL)
 
 
@@ -13,3 +12,4 @@
 * Find and document chocolate chip cookie recipe that I like
 ** It might be this [https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/ recipe] but I am not sure.
 ** Cranberries + Cardamom goes good with chocolate chip cookies.
+* add page for [https://www.blissfulbasil.com/wprm_print/22721 Mushroom Paella] (blissful basil)
