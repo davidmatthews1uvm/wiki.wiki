@@ -7,8 +7,71 @@
 |-
 | [https://cooking.nytimes.com/recipes/1022577-triple-ginger-muffins Triple-Ginger Muffins] || Lidey Heuck || Not Made
 |-
-|  
+| [https://cooking.nytimes.com/recipes/1022535-chewy-earl-grey-sugar-cookies Chewy Earl Grey Sugar Cookies] || Yossy Arefi || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1013363-pumpkin-and-ginger-scones Pumpkin and Ginger Scones] || Martha Rose Shulman || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1019152-salted-chocolate-chunk-shortbread-cookies Salted Chocolate Chunk Shortbread Cookies] || Alison Roman || Probably Made
+|-
+| [https://cooking.nytimes.com/recipes/1020591-pumpkin-maple-cornbread Pumpkin Maple Cornbread] || Samantha Seneviratne || Recommended
+|-
+| [https://cooking.nytimes.com/recipes/1021137-strawberry-shortbread-and-cream Strawberry Shortbread and Cream] || Melissa Clark || Made
+|-
+| [https://cooking.nytimes.com/recipes/1017798-pumpkin-bread-with-chocolate-chip-streusel Pumpkin Bread With Chocolate Chip Streusel] || Melissa Clark || Made 
+|-
+| [https://cooking.nytimes.com/recipes/1020666-japanese-cheesecake Japanese Cheesecake] || Melissa Clark || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1018045-chocolate-babka Chocolate Babka] || Melissa Clark || Not Made
+|-
 |}
+
+{| class="wikitable sortable"
+|-
+! Entrees !! Author !! Notes
+|-
+| [https://cooking.nytimes.com/recipes/1016196-coconut-red-curry-with-tofu Coconut Red Curry With Tofu] || Melissa Clark || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1016965-brown-butter-skillet-cornbread Brown Butter Skillet Cornbread] || Melissa Clark | Made
+|-
+| [https://cooking.nytimes.com/recipes/1020550-vegetable-pajeon-korean-scallion-pancakes-with-vegetables Vegetable Pajeon Korean Scallion Pancakes with Vegetables] || Melissa Clark & Sohui Kim || Made
+|-
+| [https://cooking.nytimes.com/recipes/1022024-crispy-gnocchi-with-burst-tomatoes-and-mozzarella Crispy Gnocchi With Burst Tomatoes and Mozzarella] || Ali Slagle || Made
+|-
+| [https://cooking.nytimes.com/recipes/1014721-shakshuka-with-feta Shakshuka With Feta] || Melissa Clark || Made
+|-
+| [https://cooking.nytimes.com/recipes/1017022-mushroom-risotto-with-peas Mushroom Risotto With Peas] || Martha Rose Shulman || Made
+|-
+| [https://cooking.nytimes.com/recipes/1019607-roasted-cauliflower-paneer-and-lentil-salad Rosed Cauliflower, Paneer and Lentil Salad] || Mayukh Sen & Nik Sharma || Made
+|-
+| [https://cooking.nytimes.com/recipes/1021485-one-pan-orzo-with-spinach-and-feta One-Pan Orzo With Spinach and Feta] || Melissa Clark || Made
+|-
+| [https://cooking.nytimes.com/recipes/1020910-aloo-masala-spiced-potatoes Aloo Masala ( Spiced Potatoes)] || Tejal Rao || Made - Prefer version from Madhur Jaffrey's Indian Cooking Book
+|-
+| [https://cooking.nytimes.com/recipes/1020739-indian-butter-chickpeas Indian Butter Chickpeas] || Melissa Clark || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/9558-takeout-style-sesame-noodles  Takeout Style Sesame Noodles] || Sam Sifton, Shorty Tang, & Ed Schoenfeld || Made
+|-
+| [https://cooking.nytimes.com/recipes/1013318-ricotta-cheese-gnocchi Ricotta Cheese Gnocchi] || Mark Bittman || Made
+|-
+| [https://cooking.nytimes.com/recipes/1020453-crisp-gnocchi-with-brussels-sprouts-and-brown-butter Crisp Gnocchi With Brussels Sprouts and Brown Butter] || Ali Slagle || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1020094-tofu-makhani-indian-butter-tofu Tofu Makhani (Indian Butter Tofu)] || Sarah Copeland || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/12378-saag-tofu-tofu-with-spinach-ginger-coriander-and-turmeric Saag Paneer] || Martha Rose Shulman || Made? Prefer Recipe in Saveur
+|-
+| [https://cooking.nytimes.com/recipes/1019471-sweet-and-spicy-tofu-with-soba-noodles Sweet and Spicy Tofu with Soba Noodles] || Sarah Copeland || Not Made
+|-
+| [https://cooking.nytimes.com/recipes/1017114-noodle-bowl-with-soba-enoki-mushrooms-sugar-snap-peas-and-tofu] || ||
+|-
+| [] || ||
+|-
+| [] || ||
+|-
+| [] || ||
+|-
+|}
+
+
 
 
 
