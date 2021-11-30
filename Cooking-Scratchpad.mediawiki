@@ -1,4 +1,6 @@
 == NYT Cooking ==
+NOTE: Considering importing recipes from NYT Cooking App. Started this process but might not finish unless I end up preferring this viewing  / searching format.
+
 {| class="wikitable sortable"
 |-
 ! Desserts !! Author !! Notes
